@@ -1,0 +1,75 @@
+{
+  "counters": [
+    {
+      "name": "ring",
+      "value": 30.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    },
+    {
+      "name": "n",
+      "value": 100.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    }
+  ],
+  "props": [
+    {
+      "name": "extent",
+      "value": 13.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    },
+    {
+      "name": "spacing",
+      "value": 0.4522522522522527,
+      "min": 0.0,
+      "max": 1.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": false,
+      "secondaryValue": null
+    }
+  ],
+  "operations": [
+    {
+      "name": "new",
+      "value": "ring*extent*3",
+      "base_transform": 1,
+      "enabled": true
+    },
+    {
+      "name": "new",
+      "value": "(spacing*1000/(2*pi*ring))*n",
+      "base_transform": 2,
+      "enabled": true
+    },
+    {
+      "name": "new",
+      "value": "ring*0.2",
+      "base_transform": 3,
+      "enabled": true
+    }
+  ],
+  "chars": "😘😥😡😣😭😱",
+  "charSelector": "ring",
+  "fontSizeSelector": "10+ring*1.2",
+  "bgColor": "Color(0xab3e65c9)",
+  "shouldCenter": true
+}

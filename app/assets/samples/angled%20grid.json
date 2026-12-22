@@ -1,0 +1,87 @@
+{
+  "counters": [
+    {
+      "name": "row",
+      "value": 56.99999999999999,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    },
+    {
+      "name": "col",
+      "value": 28.000000000000004,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    }
+  ],
+  "props": [
+    {
+      "name": "constant1",
+      "value": 70.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    },
+    {
+      "name": "slant",
+      "value": 24.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    }
+  ],
+  "operations": [
+    {
+      "name": "new",
+      "value": "ceil((row%2)+0.5)",
+      "base_transform": 4,
+      "enabled": true
+    },
+    {
+      "name": "translate1",
+      "value": "constant1 * row",
+      "base_transform": 0,
+      "enabled": true
+    },
+    {
+      "name": "translate2",
+      "value": "constant1 * col",
+      "base_transform": 1,
+      "enabled": true
+    },
+    {
+      "name": "new",
+      "value": "slant",
+      "base_transform": 2,
+      "enabled": true
+    },
+    {
+      "name": "new",
+      "value": "-1000",
+      "base_transform": 1,
+      "enabled": true
+    }
+  ],
+  "chars": "🍾🎂🥤🍺🍸",
+  "charSelector": "row",
+  "fontSizeSelector": "30",
+  "bgColor": "Color(0xff9ef0b0)",
+  "shouldCenter": false
+}

@@ -1,0 +1,109 @@
+{
+  "counters": [
+    {
+      "name": "I",
+      "value": 66.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    },
+    {
+      "name": "J",
+      "value": 23.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    }
+  ],
+  "props": [
+    {
+      "name": "constant1",
+      "value": 41.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    },
+    {
+      "name": "con2",
+      "value": 69.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    },
+    {
+      "name": "anime",
+      "value": 60.400000000000304,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    },
+    {
+      "name": "c3",
+      "value": 2.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    }
+  ],
+  "operations": [
+    {
+      "name": "new",
+      "value": "abs(con2* sin((I+anime/5)/5) *0.01)",
+      "base_transform": 4,
+      "enabled": true
+    },
+    {
+      "name": "translate1",
+      "value": "constant1 * (I+anime/5)",
+      "base_transform": 0,
+      "enabled": true
+    },
+    {
+      "name": "translate2",
+      "value": "con2*5 * sin((I+anime/5)/5) ",
+      "base_transform": 1,
+      "enabled": true
+    },
+    {
+      "name": "new",
+      "value": "J*50",
+      "base_transform": 1,
+      "enabled": true
+    },
+    {
+      "name": "new",
+      "value": "500",
+      "base_transform": 1,
+      "enabled": false
+    }
+  ],
+  "chars": "🍉🍒🍎🍑",
+  "charSelector": "J",
+  "fontSizeSelector": "40",
+  "bgColor": "Color(0xffffd3d3)",
+  "shouldCenter": false
+}

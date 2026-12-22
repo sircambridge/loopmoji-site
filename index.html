@@ -1,0 +1,64 @@
+---
+layout: default
+title: Big patterns from tiny formulas
+---
+<section class="wrap hero">
+<h1>Big patterns from tiny formulas</h1>
+<p>An emoji pattern maker that teaches kids to think in loops, numbers and formulas. Change one number below and see what the maths does.</p>
+</section>
+
+<section class="wrap explore">
+<div class="stage" id="stage"><canvas id="hero" role="img"></canvas></div>
+<div class="panel">
+<p class="idea" id="idea"></p>
+<h2 id="name"></h2>
+<p class="why" id="why"></p>
+<code class="formula" id="formula"></code>
+<div class="knob"><label for="knob" id="knob-name"></label><input id="knob" type="range"><output id="knob-value" for="knob"></output></div>
+<p class="fact" id="fact" aria-live="polite"></p>
+<p class="ask"><strong>Think about it:</strong> <span id="ask"></span></p>
+</div>
+</section>
+
+<section class="wrap picks">
+<h2>Six ideas to play with</h2>
+<div class="grid" id="picks"></div>
+</section>
+
+<section class="sun" id="loop"><div class="wrap band split">
+<div class="stack">
+<h2>A loop is just counting</h2>
+<p>The loop counts 1, 2, 3 and calls the number <b>n</b>. Each emoji puts its own n into the same two formulas. Step through and do the sums yourself.</p>
+<div class="sums"><strong>Emoji number <i data-n style="font-style:normal"></i></strong><span>Move out 10 × <i data-n style="font-style:normal"></i> = <b id="move"></b> steps</span><span>Turn 25 × <i data-n style="font-style:normal"></i> = <b id="turn"></b>°</span></div>
+<div class="step"><label for="nth">n</label><input id="nth" type="range" min="1" max="15" step="1"><button class="btn dark" id="next" type="button">Next emoji</button></div>
+</div>
+<div class="sheet"><canvas id="spiral" role="img"></canvas></div>
+</div></section>
+
+<section class="wrap band">
+<h2>What kids pick up while they play</h2>
+<div class="grid">
+<div class="card"><h3>Loops</h3><p>One instruction, done again for every emoji. No copying and pasting.</p><code>n = 1, 2, 3 … 40</code></div>
+<div class="card"><h3>Numbers with names</h3><p>Call a number “twist” and use it everywhere. Change it once and the whole picture follows.</p><code>twist = 25</code></div>
+<div class="card"><h3>Formulas</h3><p>A rule that turns each emoji’s number into a place, a size or a turn.</p><code>twist × n</code></div>
+<div class="card"><h3>Angles and waves</h3><p>Why 360 ÷ 12 makes a clock, and how sin and cos draw waves and petals.</p><code>wave × sin(n)</code></div>
+</div>
+</section>
+
+<section class="try" id="try"><div class="wrap band split">
+<div class="stack">
+<h2>Try the whole app right here</h2>
+<p>Animated lessons, magic buttons, sixteen puzzles and the full editor, all in this page. Nothing to install and no account needed.</p>
+<a class="btn" id="start" href="{{ '/app/' | relative_url }}">Start the app</a>
+<p>It takes a few seconds to load. On a phone it opens full screen.</p>
+</div>
+<div class="phone" id="phone"><img src="{{ '/images/first-lesson.png' | relative_url }}" alt="The app's first lesson: Let's make a pattern!"></div>
+</div></section>
+
+<section class="wrap band" id="download">
+<h2>Make your own</h2>
+<div class="grid">
+{% for d in site.data.downloads %}{% assign link = site[d.key] %}<div class="card get"><h3>{{ d.name }}</h3><p>{{ d.text }}</p>{% if link and link != "" %}<a class="btn" href="{{ link }}">Download for {{ d.name }}</a>{% else %}<span class="btn off">Coming soon</span>{% endif %}</div>
+{% endfor %}</div>
+</section>
+<script src="{{ '/js/patterns.js' | relative_url }}"></script>

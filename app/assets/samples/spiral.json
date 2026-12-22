@@ -1,0 +1,57 @@
+{
+  "counters": [
+    {
+      "name": "I",
+      "value": 7.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    },
+    {
+      "name": "J",
+      "value": 8.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    }
+  ],
+  "props": [
+    {
+      "name": "constant1",
+      "value": 30.0,
+      "min": 0.0,
+      "max": 100.0,
+      "animate": false,
+      "forwards": true,
+      "increment": 0.1,
+      "isInt": true,
+      "secondaryValue": null
+    }
+  ],
+  "operations": [
+    {
+      "name": "translate1",
+      "value": "constant1 * I",
+      "base_transform": 0,
+      "enabled": true
+    },
+    {
+      "name": "translate2",
+      "value": "constant1 * J",
+      "base_transform": 1,
+      "enabled": true
+    }
+  ],
+  "chars": "😘😥😡😣😭😱",
+  "charSelector": "I",
+  "fontSizeSelector": "20+J",
+  "bgColor": "Color(0xffffffff)"
+}

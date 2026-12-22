@@ -1,0 +1,16 @@
+title: Loopmoji
+description: An emoji pattern maker that teaches kids to think in loops, numbers and formulas.
+lang: en_US
+url: "https://sircambridge.github.io"
+baseurl: "/loopmoji-site"
+
+# Downloads. Leave one empty and the site shows "Coming soon" for it.
+windows_url: ""
+android_url: ""
+ios_url: ""
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

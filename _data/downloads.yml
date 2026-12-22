@@ -1,0 +1,9 @@
+- name: Windows
+  key: windows_url
+  text: Windows 10 and 11. Unzip the folder and open the app.
+- name: Android
+  key: android_url
+  text: Phones and tablets. Android will ask you to allow the install.
+- name: iPhone and iPad
+  key: ios_url
+  text: Being tested now.
