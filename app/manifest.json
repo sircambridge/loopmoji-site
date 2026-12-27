@@ -1,12 +1,12 @@
 {
-    "name": "unicode_spirals",
-    "short_name": "unicode_spirals",
+    "name": "Loopmoji",
+    "short_name": "Loopmoji",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#FFE04D",
+    "theme_color": "#FFE04D",
+    "description": "A pattern-making game for kids that teaches math and coding loops.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {

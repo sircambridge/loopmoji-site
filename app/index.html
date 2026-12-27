@@ -18,22 +18,33 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="description" content="A pattern-making game for kids that teaches math and coding loops.">
 
   <!-- iOS meta tags & icons -->
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="unicode_spirals">
+  <meta name="apple-mobile-web-app-title" content="Loopmoji">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>unicode_spirals</title>
+  <title>Loopmoji</title>
   <link rel="manifest" href="manifest.json">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFE04D">
+  <style>
+    body { margin: 0; background: #FFE04D; }
+    #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; color: #17171C; font: 700 20px system-ui, sans-serif; }
+    #loading img { width: 112px; height: 112px; border-radius: 26px; animation: turn 2.4s ease-in-out infinite; }
+    @keyframes turn { 50% { transform: rotate(25deg); } }
+    @media (prefers-reduced-motion: reduce) { #loading img { animation: none; } }
+  </style>
 
 </head>
 <body>
+  <div id="loading" role="status"><img src="icons/Icon-192.png" alt="">Loading Loopmoji…</div>
+  <script>addEventListener('flutter-first-frame', function () { document.getElementById('loading').remove(); });</script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

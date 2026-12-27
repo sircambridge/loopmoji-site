@@ -175,14 +175,3 @@ follow.forEach((button, i) => {
     $('answer').textContent = `40 × ${i + 1} = ${40 * (i + 1)}, so emoji ${i + 1} turns ${40 * (i + 1)}° clockwise.`;
   };
 });
-
-// The demo is a few megabytes, so it only loads when asked for. Phones get the full page.
-$('start').onclick = (e) => {
-  if (innerWidth < 700) return;
-  e.preventDefault();
-  const app = document.createElement('iframe');
-  app.src = e.currentTarget.href;
-  app.title = 'Loopmoji';
-  $('phone').replaceChildren(app);
-  app.focus();
-};

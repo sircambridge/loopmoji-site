@@ -7,7 +7,7 @@ title: Change one number, change the whole pattern
 <p>Drag the picture and watch the formula change with it. That’s how Loopmoji teaches kids to think in loops, numbers and formulas.</p>
 </section>
 
-<section class="wrap explore">
+<section class="wrap explore" id="try">
 <div class="stage" id="stage"><canvas id="hero" role="img"></canvas><p class="drag" id="drag" aria-hidden="true">Drag me <span>↔</span></p></div>
 <div class="panel">
 <p class="idea" id="idea"></p>
@@ -48,7 +48,8 @@ title: Change one number, change the whole pattern
 </section>
 
 <section class="wrap looks">
-<h2>A look inside</h2>
+<h2>A look inside the app</h2>
+<p>There are animated lessons and sixteen puzzles too.</p>
 <div class="grid">
 <figure><div class="phone"><img src="{{ '/images/editor.webp' | relative_url }}" width="780" height="1560" loading="lazy" alt="The editor: a slanted grid of emojis above magic buttons and a list of steps."></div><figcaption><strong>Swipe to change it</strong> Pick a number, then swipe the picture.</figcaption></figure>
 <figure><div class="phone"><img src="{{ '/images/formula.webp' | relative_url }}" width="780" height="1560" loading="lazy" alt="The formula twist × n above keys for names, functions and digits."></div><figcaption><strong>Build a formula</strong> Tap names, numbers and functions together.</figcaption></figure>
@@ -66,19 +67,10 @@ title: Change one number, change the whole pattern
 </div>
 </section>
 
-<section class="try" id="try"><div class="wrap band split">
-<div class="stack">
-<h2>Try the whole app right here</h2>
-<p>Every pattern opens ready to change: drag the picture, tap a magic button or rewrite the formula. There are animated lessons and sixteen puzzles too. Nothing to install and no account needed.</p>
-<a class="btn" id="start" href="{{ '/app/' | relative_url }}">Start the app</a>
-<p>It takes a few seconds to load. On a phone it opens full screen.</p>
-</div>
-<div class="phone" id="phone"><img src="{{ '/images/first-lesson.png' | relative_url }}" alt="The app's first lesson: Let's make a pattern!"></div>
-</div></section>
-
 <section class="wrap band" id="download">
 <h2>Make your own</h2>
 <div class="grid">
+<div class="card get"><h3>In your browser</h3><p>The full app, filling the whole screen, with every lesson and puzzle. Nothing to install. It’s about a 4 MB download.</p><a class="btn" href="{{ '/app/' | relative_url }}">Open the full app</a></div>
 {% for d in site.data.downloads %}{% assign link = site[d.key] %}<div class="card get"><h3>{{ d.name }}</h3><p>{{ d.text }}</p>{% if link and link != "" %}<a class="btn" href="{{ link }}">Download for {{ d.name }}</a>{% else %}<span class="btn off">Coming soon</span>{% endif %}</div>
 {% endfor %}</div>
 </section>

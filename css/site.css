@@ -79,12 +79,8 @@ input[type=range] { width: 100%; min-height: 44px; margin: 0; accent-color: var(
 .card code { font: 600 16px var(--mono); color: var(--sun); }
 .card.get { gap: 14px; padding: 28px; }
 .card.get p { color: var(--soft); }
-.try { background: var(--panel); }
-.try .split { justify-content: center; }
-.try .stack { align-items: flex-start; }
-.try .stack p { max-width: 28em; }
 .phone { flex: 0 1 400px !important; padding: 12px; border-radius: 44px; background: var(--ink); box-shadow: 0 0 0 2px var(--line); }
-.phone img, .phone iframe { display: block; width: 100%; aspect-ratio: 1 / 2; border: 0; border-radius: 33px; background: var(--sun); }
+.phone img { display: block; width: 100%; aspect-ratio: 1 / 2; border: 0; border-radius: 33px; background: var(--sun); }
 .phone img { height: auto; }
 .phone img[hidden] { display: none; }
 .follow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -95,7 +91,8 @@ input[type=range] { width: 100%; min-height: 44px; margin: 0; accent-color: var(
 #explain { justify-content: center; }
 #explain .stack p { max-width: 28em; }
 .looks { padding-bottom: 80px; }
-.looks h2 { margin-bottom: 28px; }
+.looks h2 { margin-bottom: 12px; }
+.looks > p { margin-bottom: 28px; }
 .looks .grid { gap: 32px; }
 .looks figure { margin: 0 auto; width: 100%; max-width: 340px; }
 .looks figcaption { margin-top: 16px; }
