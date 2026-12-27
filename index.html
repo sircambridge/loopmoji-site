@@ -1,14 +1,14 @@
 ---
 layout: default
-title: Big patterns from tiny formulas
+title: Change one number, change the whole pattern
 ---
 <section class="wrap hero">
-<h1>Big patterns from tiny formulas</h1>
-<p>An emoji pattern maker that teaches kids to think in loops, numbers and formulas. Change one number below and see what the maths does.</p>
+<h1><span>Change one number.</span> <span>Change the whole pattern.</span></h1>
+<p>Drag the picture and watch the formula change with it. That’s how Loopmoji teaches kids to think in loops, numbers and formulas.</p>
 </section>
 
 <section class="wrap explore">
-<div class="stage" id="stage"><canvas id="hero" role="img"></canvas></div>
+<div class="stage" id="stage"><canvas id="hero" role="img"></canvas><p class="drag" id="drag" aria-hidden="true">Drag me <span>↔</span></p></div>
 <div class="panel">
 <p class="idea" id="idea"></p>
 <h2 id="name"></h2>
@@ -16,12 +16,13 @@ title: Big patterns from tiny formulas
 <code class="formula" id="formula"></code>
 <div class="knob"><label for="knob" id="knob-name"></label><input id="knob" type="range"><output id="knob-value" for="knob"></output></div>
 <p class="fact" id="fact" aria-live="polite"></p>
+<button class="btn" id="surprise" type="button">Surprise me</button>
 <p class="ask"><strong>Think about it:</strong> <span id="ask"></span></p>
 </div>
 </section>
 
 <section class="wrap picks">
-<h2>Six ideas to play with</h2>
+<h2>Pick another one to change</h2>
 <div class="grid" id="picks"></div>
 </section>
 
@@ -34,6 +35,26 @@ title: Big patterns from tiny formulas
 </div>
 <div class="sheet"><canvas id="spiral" role="img"></canvas></div>
 </div></section>
+
+<section class="wrap band split" id="explain">
+<div class="stack">
+<h2>Stuck? Ask what’s going on</h2>
+<p>Every formula has an “Explain what’s going on” button. It works through the child’s own formula, one emoji at a time, and rings that emoji in the picture.</p>
+<p>Here twist is 40. Tap a number and watch the answer grow:</p>
+<div class="follow" id="follow" role="group" aria-label="Follow emoji number n"><b>n</b>{% for i in (1..5) %}<button type="button" aria-pressed="{% if i == 3 %}true{% else %}false{% endif %}">{{ i }}</button>{% endfor %}</div>
+<p class="answer" id="answer" aria-live="polite">40 × 3 = 120, so emoji 3 turns 120° clockwise.</p>
+</div>
+<div class="phone shots" id="explain-shots">{% for i in (1..5) %}<img src="{{ '/images/explain-' | append: i | append: '.webp' | relative_url }}" width="780" height="1560" alt="The app explaining twist × n for emoji number {{ i }}, which has a red ring in a small picture of the pattern."{% unless i == 3 %} hidden{% endunless %}>{% endfor %}</div>
+</section>
+
+<section class="wrap looks">
+<h2>A look inside</h2>
+<div class="grid">
+<figure><div class="phone"><img src="{{ '/images/editor.webp' | relative_url }}" width="780" height="1560" loading="lazy" alt="The editor: a slanted grid of emojis above magic buttons and a list of steps."></div><figcaption><strong>Swipe to change it</strong> Pick a number, then swipe the picture.</figcaption></figure>
+<figure><div class="phone"><img src="{{ '/images/formula.webp' | relative_url }}" width="780" height="1560" loading="lazy" alt="The formula twist × n above keys for names, functions and digits."></div><figcaption><strong>Build a formula</strong> Tap names, numbers and functions together.</figcaption></figure>
+<figure><div class="phone"><img src="{{ '/images/ideas.webp' | relative_url }}" width="780" height="1560" loading="lazy" alt="A new step offering three formulas to try, each explained in a few words."></div><figcaption><strong>Never a blank page</strong> A new step comes with ideas to try.</figcaption></figure>
+</div>
+</section>
 
 <section class="wrap band">
 <h2>What kids pick up while they play</h2>
@@ -48,7 +69,7 @@ title: Big patterns from tiny formulas
 <section class="try" id="try"><div class="wrap band split">
 <div class="stack">
 <h2>Try the whole app right here</h2>
-<p>Animated lessons, magic buttons, sixteen puzzles and the full editor, all in this page. Nothing to install and no account needed.</p>
+<p>Every pattern opens ready to change: drag the picture, tap a magic button or rewrite the formula. There are animated lessons and sixteen puzzles too. Nothing to install and no account needed.</p>
 <a class="btn" id="start" href="{{ '/app/' | relative_url }}">Start the app</a>
 <p>It takes a few seconds to load. On a phone it opens full screen.</p>
 </div>

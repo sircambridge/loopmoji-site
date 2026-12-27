@@ -22,6 +22,8 @@ p { margin: 0; }
 .brand { font: 800 20px var(--display); flex-grow: 1; text-decoration: none; }
 .nav { padding: 12px 0; white-space: nowrap; }
 .hero { padding-top: 32px; padding-bottom: 40px; }
+.hero h1 { max-width: none; }
+.hero h1 span { display: block; text-wrap: balance; }
 .hero p { margin-top: 20px; font-size: 22px; max-width: 32em; }
 canvas { display: block; width: 100%; }
 input[type=range] { width: 100%; min-height: 44px; margin: 0; accent-color: var(--sun); }
@@ -29,7 +31,11 @@ input[type=range] { width: 100%; min-height: 44px; margin: 0; accent-color: var(
 
 .explore { display: flex; flex-wrap: wrap; gap: 24px; padding-bottom: 32px; }
 .stage { flex: 1.35 1 460px; min-width: 0; border-radius: 12px; }
-.stage canvas { aspect-ratio: 1.12; }
+.stage { position: relative; }
+.stage canvas { aspect-ratio: 1.12; touch-action: pan-y; cursor: ew-resize; }
+.drag { position: absolute; left: 14px; top: 14px; padding: 6px 18px; border-radius: 6px; background: var(--ink); color: #fff; font-weight: 700; white-space: nowrap; pointer-events: none; }
+.drag[hidden] { display: none; }
+.panel .btn { align-self: flex-start; }
 .panel { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
 .panel h2 { font-size: clamp(26px, 3vw, 36px); }
 .idea { font-weight: 700; color: var(--sun); }
@@ -79,6 +85,21 @@ input[type=range] { width: 100%; min-height: 44px; margin: 0; accent-color: var(
 .try .stack p { max-width: 28em; }
 .phone { flex: 0 1 400px !important; padding: 12px; border-radius: 44px; background: var(--ink); box-shadow: 0 0 0 2px var(--line); }
 .phone img, .phone iframe { display: block; width: 100%; aspect-ratio: 1 / 2; border: 0; border-radius: 33px; background: var(--sun); }
+.phone img { height: auto; }
+.phone img[hidden] { display: none; }
+.follow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.follow b { padding: 4px 12px; border-radius: 6px; background: var(--sun); color: var(--ink); }
+.follow button { width: 52px; height: 52px; border: 2px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+.follow button[aria-pressed=true] { border-color: var(--sun); background: var(--sun); color: var(--ink); }
+.answer { min-height: 54px; font-weight: 700; }
+#explain { justify-content: center; }
+#explain .stack p { max-width: 28em; }
+.looks { padding-bottom: 80px; }
+.looks h2 { margin-bottom: 28px; }
+.looks .grid { gap: 32px; }
+.looks figure { margin: 0 auto; width: 100%; max-width: 340px; }
+.looks figcaption { margin-top: 16px; }
+.looks strong { display: block; font-size: 20px; }
 .foot { display: flex; gap: 24px; padding-bottom: 32px; }
 .foot span { flex-grow: 1; }
 .words { max-width: 760px; padding-top: 32px; padding-bottom: 80px; }

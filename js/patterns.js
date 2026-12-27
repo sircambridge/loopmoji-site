@@ -110,14 +110,42 @@ G.forEach((g, i) => {
   canvas.setAttribute('aria-hidden', 'true');
   label.append(text('strong', g.name), g.idea);
   button.append(canvas, label);
-  button.onclick = () => choose(i);
+  button.onclick = () => { takeOver(); choose(i); };
   thumbs.push({ button, canvas });
   $('picks').append(button);
 });
-$('knob').oninput = (e) => { vals[pick] = +e.target.value; show(); };
+function set(v) {
+  const g = G[pick], steps = Math.round((v - g.min) / g.step);
+  vals[pick] = Math.min(g.max, Math.max(g.min, tidy(g.min + steps * g.step)));
+  $('knob').value = vals[pick];
+  show();
+}
+// Until someone takes over, the first pattern changes by itself to show what the number does.
+let demo = true, held = null;
+function takeOver() { demo = false; $('drag').hidden = true; $('fact').setAttribute('aria-live', 'polite'); }
+$('knob').oninput = (e) => { takeOver(); set(+e.target.value); };
+$('surprise').onclick = () => {
+  takeOver();
+  const g = G[pick], old = vals[pick], steps = Math.round((g.max - g.min) / g.step);
+  while (vals[pick] === old) set(g.min + Math.floor(Math.random() * (steps + 1)) * g.step);
+};
+// Dragging sideways on the picture turns the same knob. Up and down still scrolls the page.
+$('hero').onpointerdown = (e) => {
+  if (e.button) return;
+  held = { x: e.clientX, from: vals[pick] };
+  $('hero').setPointerCapture(e.pointerId);
+};
+$('hero').onpointermove = (e) => {
+  if (!held || Math.abs(e.clientX - held.x) < 4) return;
+  if (demo) takeOver();
+  const g = G[pick];
+  set(held.from + (e.clientX - held.x) / $('hero').clientWidth * 1.4 * (g.max - g.min));
+};
+$('hero').onpointerup = $('hero').onpointercancel = () => { held = null; };
 $('nth').oninput = (e) => count(+e.target.value);
 $('next').onclick = () => count(n % 15 + 1);
 choose(0);
+$('fact').setAttribute('aria-live', 'off');
 count(7);
 
 const still = matchMedia('(prefers-reduced-motion: reduce)');
@@ -125,6 +153,10 @@ let last = 0, t = 0;
 function frame(now) {
   if (!still.matches && last) t += Math.min(50, now - last) / 1000;
   last = now;
+  if (demo && !held && !still.matches) {
+    const g = G[pick], v = g.min + (g.max - g.min) * (0.5 + 0.5 * Math.cos(t * 0.7));
+    if (Math.abs(v - vals[pick]) > g.step * 0.6) set(v);
+  }
   const g = G[pick], spiral = [];
   paint($('hero'), g.make(vals[pick], t), g.span, g.size);
   G.forEach((x, i) => paint(thumbs[i].canvas, x.make(vals[i], t), x.span * 1.05, x.size));
@@ -133,6 +165,16 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+
+// The explain pane: real screenshots, one for each number.
+const follow = [...$('follow').querySelectorAll('button')], shots = [...$('explain-shots').children];
+follow.forEach((button, i) => {
+  button.onclick = () => {
+    follow.forEach((b) => b.setAttribute('aria-pressed', b === button));
+    shots.forEach((shot, k) => { shot.hidden = k !== i; });
+    $('answer').textContent = `40 × ${i + 1} = ${40 * (i + 1)}, so emoji ${i + 1} turns ${40 * (i + 1)}° clockwise.`;
+  };
+});
 
 // The demo is a few megabytes, so it only loads when asked for. Phones get the full page.
 $('start').onclick = (e) => {
