@@ -5,6 +5,12 @@ title: Change one number, change the whole pattern
 <section class="wrap hero">
 <h1><span>Change one number.</span> <span>Change the whole pattern.</span></h1>
 <p>Drag the picture and watch the formula change with it. That’s how Loopmoji teaches kids to think in loops, numbers and formulas.</p>
+<div class="gets" role="group" aria-label="Get the app">
+{% for d in site.data.downloads %}{% assign link = site[d.key] %}{% if link and link != "" %}<a class="btn" data-event="download_{{ d.key | remove: '_url' }}" href="{{ link }}">Download for {{ d.name }}</a>
+{% else %}<span class="btn off">{{ d.name }}: coming soon</span>
+{% endif %}{% endfor %}<a class="btn line" data-event="open_full_app" href="{{ '/app/' | relative_url }}">Open in your browser</a>
+</div>
+<p class="small">Free, with no ads. <a href="#download">How to install it</a></p>
 </section>
 
 <section class="wrap explore" id="try">

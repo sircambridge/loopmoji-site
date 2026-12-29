@@ -8,7 +8,8 @@ https://loopmoji.com. The domain is at GoDaddy; `CNAME` tells GitHub Pages about
 - `js/why.js`: the "Tap any emoji" demo, which works out one emoji step by step.
 - `app/`: a web build of the Flutter app, full screen on its own page. The home page only links to it, so
   nothing in it downloads until someone opens it.
-- `_data/downloads.yml`: the text for each download. The links are in `_config.yml`.
+- `_data/downloads.yml`: the text for each download. The links are in `_config.yml`. They go to the latest release
+  of this repository, which `tool/release.ps1` in the app's folder makes.
 
 ## Preview
 

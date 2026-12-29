@@ -25,6 +25,9 @@ p { margin: 0; }
 .hero h1 { max-width: none; }
 .hero h1 span { display: block; text-wrap: balance; }
 .hero p { margin-top: 20px; font-size: 22px; max-width: 32em; }
+.gets { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.btn.line { background: none; border: 2px solid var(--sun); color: var(--text); }
+.hero .small { margin-top: 14px; font-size: 17px; color: var(--soft); }
 canvas { display: block; width: 100%; }
 input[type=range] { width: 100%; min-height: 44px; margin: 0; accent-color: var(--sun); }
 .sun input[type=range] { accent-color: var(--ink); }

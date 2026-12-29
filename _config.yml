@@ -8,8 +8,8 @@ baseurl: ""
 analytics_id: "G-KD72FE3QL1"
 
 # Downloads. Leave one empty and the site shows "Coming soon" for it.
-windows_url: ""
-android_url: ""
+windows_url: "https://github.com/sircambridge/loopmoji-site/releases/latest/download/Loopmoji-Windows.zip"
+android_url: "https://github.com/sircambridge/loopmoji-site/releases/latest/download/Loopmoji.apk"
 ios_url: ""
 
 plugins:
