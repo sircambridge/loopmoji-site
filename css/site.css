@@ -74,6 +74,27 @@ input[type=range] { width: 100%; min-height: 44px; margin: 0; accent-color: var(
 .sheet { border-radius: 12px; background: #fff; }
 .sheet canvas { aspect-ratio: 1.1; }
 
+.lead { max-width: 34em; margin-bottom: 28px; }
+#why-here h2 { margin-bottom: 12px; }
+.why-demo { display: grid; gap: 24px 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); align-items: start; }
+.why-demo > * { min-width: 0; }
+.flower { flex: none; background: #D9EBFF; }
+.flower canvas { aspect-ratio: 1; touch-action: manipulation; cursor: pointer; }
+.count, .constant { padding: 2px 7px; border-radius: 6px; color: var(--ink); }
+.count { background: var(--sun); }
+.constant, #why-here .knob label { background: #FFC2D1; }
+.mine { display: flex; flex-wrap: wrap; gap: 12px 28px; }
+.mine div { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+.mine output { min-width: 1.6em; font-size: 22px; text-align: center; }
+.mine button { width: 44px; height: 44px; border: 2px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 24px; line-height: 1; cursor: pointer; }
+.mine button:hover { border-color: var(--sun); }
+.steps { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.steps li { padding: 12px 16px; border-radius: 12px; background: #fff; color: var(--ink); }
+.steps strong, .steps code, .steps span { display: block; }
+.steps code { font: 600 16px/1.9 var(--mono); }
+.steps span { color: #A31C2E; font: 700 16px/1.6 var(--mono); }
+.end { min-height: 54px; padding: 12px 16px; border-radius: 12px; background: #D9EBFF; color: var(--ink); font-weight: 700; }
+
 .card { display: flex; flex-direction: column; gap: 8px; padding: 24px; border-radius: 12px; background: var(--panel); }
 .card p { flex-grow: 1; }
 .card code { font: 600 16px var(--mono); color: var(--sun); }

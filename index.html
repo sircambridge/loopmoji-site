@@ -36,6 +36,25 @@ title: Change one number, change the whole pattern
 <div class="sheet"><canvas id="spiral" role="img"></canvas></div>
 </div></section>
 
+<section class="wrap band" id="why-here">
+<h2>Tap any emoji. See why it’s there.</h2>
+<p class="lead">Every emoji follows the same steps. Only its own numbers are different. Pick one and follow it from the start spot to its place.</p>
+<div class="why-demo">
+<div class="stack">
+<div class="stage flower"><canvas id="flower" role="img"></canvas><p class="drag" id="why-tap" aria-hidden="true">Tap an emoji</p></div>
+<div class="knob"><label for="twist">twist</label><input id="twist" type="range" min="0" max="30" step="1" value="8"><output id="twist-value" for="twist">8</output></div>
+</div>
+<div class="stack">
+<div class="mine">
+<div role="group" aria-label="ring"><b class="count">ring</b><button type="button" data-follow="ring" data-by="-1" aria-label="Previous ring">‹</button><output id="ring">3</output><button type="button" data-follow="ring" data-by="1" aria-label="Next ring">›</button></div>
+<div role="group" aria-label="petal"><b class="count">petal</b><button type="button" data-follow="petal" data-by="-1" aria-label="Previous petal">‹</button><output id="petal">2</output><button type="button" data-follow="petal" data-by="1" aria-label="Next petal">›</button></div>
+</div>
+<ol class="steps" id="why-steps"></ol>
+<p class="end" id="why-end" aria-live="polite"></p>
+</div>
+</div>
+</section>
+
 <section class="wrap band split" id="explain">
 <div class="stack">
 <h2>Stuck? Ask what’s going on</h2>
@@ -75,3 +94,4 @@ title: Change one number, change the whole pattern
 {% endfor %}</div>
 </section>
 <script src="{{ '/js/patterns.js' | relative_url }}"></script>
+<script src="{{ '/js/why.js' | relative_url }}"></script>

@@ -5,6 +5,7 @@ https://loopmoji.com. The domain is at GoDaddy; `CNAME` tells GitHub Pages about
 
 - `index.html`: the home page. `js/patterns.js` is the demo: the pattern you can drag, and every
   other drawing on the page. It is plain JavaScript, with no Flutter.
+- `js/why.js`: the "Tap any emoji" demo, which works out one emoji step by step.
 - `app/`: a web build of the Flutter app, full screen on its own page. The home page only links to it, so
   nothing in it downloads until someone opens it.
 - `_data/downloads.yml`: the text for each download. The links are in `_config.yml`.
