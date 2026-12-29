@@ -49,7 +49,7 @@
     },
     {
       "name": "swim",
-      "value": 0,
+      "value": 1,
       "min": 0,
       "max": 1,
       "animate": true,

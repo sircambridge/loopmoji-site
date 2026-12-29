@@ -5,7 +5,7 @@ url: "https://loopmoji.com"
 baseurl: ""
 
 # Google Analytics, shared with the full app. Empty turns it off.
-analytics_id: "G-KD72FE3QL1"
+analytics_id: "G-MQNRKVPRLS"
 
 # Downloads. Leave one empty and the site shows "Coming soon" for it.
 windows_url: "https://github.com/sircambridge/loopmoji-site/releases/latest/download/Loopmoji-Windows.zip"
