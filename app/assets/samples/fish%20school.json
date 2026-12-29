@@ -1,0 +1,95 @@
+{
+  "counters": [
+    {
+      "name": "row",
+      "value": 7,
+      "min": 0,
+      "max": 14,
+      "animate": false,
+      "forwards": true,
+      "isInt": true
+    },
+    {
+      "name": "fish",
+      "value": 40,
+      "min": 0,
+      "max": 60,
+      "animate": false,
+      "forwards": true,
+      "isInt": true
+    }
+  ],
+  "props": [
+    {
+      "name": "gap",
+      "value": 48,
+      "min": 20,
+      "max": 100,
+      "animate": false,
+      "forwards": true,
+      "isInt": true
+    },
+    {
+      "name": "depth",
+      "value": 84,
+      "min": 30,
+      "max": 150,
+      "animate": false,
+      "forwards": true,
+      "isInt": true
+    },
+    {
+      "name": "wave",
+      "value": 28,
+      "min": 0,
+      "max": 80,
+      "animate": false,
+      "forwards": true,
+      "isInt": true
+    },
+    {
+      "name": "swim",
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "animate": true,
+      "forwards": true,
+      "isInt": false
+    }
+  ],
+  "operations": [
+    {
+      "name": "point along the wave",
+      "notes": "point along the wave",
+      "value": "25 * cos(6.283 * (fish / 9 - swim) + row)",
+      "base_transform": 2,
+      "enabled": true
+    },
+    {
+      "name": "swim to the left",
+      "notes": "swim to the left",
+      "value": "gap * (fish - 9 * swim - 15)",
+      "base_transform": 0,
+      "enabled": true
+    },
+    {
+      "name": "rows that ride a wave",
+      "notes": "rows that ride a wave",
+      "value": "depth * (row - 3) + wave * sin(6.283 * (fish / 9 - swim) + row)",
+      "base_transform": 1,
+      "enabled": true
+    }
+  ],
+  "chars": "🐟🐠🐡",
+  "charSelector": "row",
+  "fontSizeSelector": "44",
+  "bgColor": "Color(0xffbfe6ff)",
+  "shouldCenter": true,
+  "shouldReverseAnimation": false,
+  "loopSeconds": 12,
+  "scale": 1,
+  "translate": [
+    0,
+    -170
+  ]
+}

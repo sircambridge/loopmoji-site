@@ -2151,6 +2151,9 @@ limitations under the License.
 --------------------------------------------------------------------------------
 cross_file
 cupertino_ui
+google_sign_in_android
+google_sign_in_ios
+google_sign_in_web
 listen
 material_ui
 path_provider
@@ -6416,6 +6419,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 --------------------------------------------------------------------------------
 flutter_lints
 google_identity_services_web
+google_sign_in
+google_sign_in_platform_interface
 plugin_platform_interface
 shared_preferences_linux
 shared_preferences_web

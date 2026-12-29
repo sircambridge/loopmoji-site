@@ -1,0 +1,70 @@
+{
+  "counters": [
+    {
+      "name": "n",
+      "value": 80,
+      "min": 0,
+      "max": 150,
+      "animate": false,
+      "forwards": true,
+      "isInt": true
+    }
+  ],
+  "props": [
+    {
+      "name": "twist",
+      "value": 23,
+      "min": 0,
+      "max": 60,
+      "animate": false,
+      "forwards": true,
+      "isInt": true
+    },
+    {
+      "name": "grow",
+      "value": 2.3,
+      "min": 0,
+      "max": 5,
+      "animate": false,
+      "forwards": true,
+      "isInt": false
+    },
+    {
+      "name": "spin",
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "animate": true,
+      "forwards": true,
+      "isInt": false
+    }
+  ],
+  "operations": [
+    {
+      "name": "move out a bit more each time",
+      "notes": "move out a bit more each time",
+      "value": "20 + grow * n",
+      "base_transform": 0,
+      "enabled": true
+    },
+    {
+      "name": "turn a bit more each time",
+      "notes": "turn a bit more each time",
+      "value": "twist * n + 360 * spin",
+      "base_transform": 2,
+      "enabled": true
+    }
+  ],
+  "chars": "🚀⭐🪐",
+  "charSelector": "n",
+  "fontSizeSelector": "20 + 0.35 * n",
+  "bgColor": "Color(0xff26262e)",
+  "shouldCenter": true,
+  "shouldReverseAnimation": false,
+  "loopSeconds": 24,
+  "scale": 1,
+  "translate": [
+    0,
+    -170
+  ]
+}
