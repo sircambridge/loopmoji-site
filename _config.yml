@@ -4,6 +4,9 @@ lang: en_US
 url: "https://sircambridge.github.io"
 baseurl: "/loopmoji-site"
 
+# Google Analytics, shared with the full app. Empty turns it off.
+analytics_id: "G-KD72FE3QL1"
+
 # Downloads. Leave one empty and the site shows "Coming soon" for it.
 windows_url: ""
 android_url: ""

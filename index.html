@@ -70,8 +70,8 @@ title: Change one number, change the whole pattern
 <section class="wrap band" id="download">
 <h2>Make your own</h2>
 <div class="grid">
-<div class="card get"><h3>In your browser</h3><p>The full app, filling the whole screen, with every lesson and puzzle. Nothing to install. It’s about a 4 MB download.</p><a class="btn" href="{{ '/app/' | relative_url }}">Open the full app</a></div>
-{% for d in site.data.downloads %}{% assign link = site[d.key] %}<div class="card get"><h3>{{ d.name }}</h3><p>{{ d.text }}</p>{% if link and link != "" %}<a class="btn" href="{{ link }}">Download for {{ d.name }}</a>{% else %}<span class="btn off">Coming soon</span>{% endif %}</div>
+<div class="card get"><h3>In your browser</h3><p>The full app, filling the whole screen, with every lesson and puzzle. Nothing to install. It’s about a 4 MB download.</p><a class="btn" data-event="open_full_app" href="{{ '/app/' | relative_url }}">Open the full app</a></div>
+{% for d in site.data.downloads %}{% assign link = site[d.key] %}<div class="card get"><h3>{{ d.name }}</h3><p>{{ d.text }}</p>{% if link and link != "" %}<a class="btn" data-event="download_{{ d.key | remove: '_url' }}" href="{{ link }}">Download for {{ d.name }}</a>{% else %}<span class="btn off">Coming soon</span>{% endif %}</div>
 {% endfor %}</div>
 </section>
 <script src="{{ '/js/patterns.js' | relative_url }}"></script>
