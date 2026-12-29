@@ -63,6 +63,26 @@ const G = [
     fact: (v) => (v === 2 ? 'Both waves run at the same speed, so the knot opens into a simple loop.' : 'The sideways wave runs ' + v + ' times while the other runs 2.'),
     ask: 'What happens when both waves have the same speed? Try 2.',
     make: (v, t) => { const o = []; for (let n = 1; n <= 90; n++) o.push({ x: 115 * Math.sin(v * 4 * n * RAD + t / 3), y: 115 * Math.sin(2 * 4 * n * RAD), e: n % 2 ? '🦋' : '✨' }); return o; } },
+  { name: 'Flower lei', idea: 'Weaving with waves', bg: '#F6EAE0', knob: 'weave', min: 0, max: 60, step: 1, val: 32, span: 400, size: 46,
+    why: 'Three strings of flowers ride the same sin wave, each a third of a wave behind the last. They keep crossing, and that makes a braid.',
+    lines: (v) => [['Weave  24 × sin(', v, ' × n - 120 × string)'], ['Turn  8.5 × n'], ['On top  the string nearest the front']],
+    fact: (v) => (v ? 'The braid repeats every ' + tidy(360 / v) + ' flowers.' : 'With no weave, the three strings just hang side by side.'),
+    ask: 'Slide weave down to 0 and the braid comes undone. Which number makes the braid repeat every 10 flowers?',
+    make: (v, t) => {
+      const o = [], breeze = 2 * Math.sin(t);
+      for (let n = 0; n < 25; n++) for (let layer = 1; layer <= 3; layer++) {
+        const string = layer + Math.round(v * n / 120), turn = 8.5 * (12 - n), out = 135 + 24 * Math.sin((v * n - 120 * string) * RAD);
+        const x = -out * Math.sin(turn * RAD), y = out * Math.cos(turn * RAD) + 95 * Math.cos(turn * RAD) - 125, a = breeze * RAD;
+        o.push({ x: x * Math.cos(a) - y * Math.sin(a), y: x * Math.sin(a) + y * Math.cos(a), a: (turn - 90 + breeze) * RAD, e: ['🌷', '🌼', '💮'][string % 3] });
+      }
+      return o;
+    } },
+  { name: 'Aloha shirt', idea: 'Waves that start late', bg: '#F3DCC3', knob: 'shift', min: 0, max: 360, step: 10, val: 140, span: 340, size: 38,
+    why: 'Every garland rides the same sin wave, but each one starts it a little later than its neighbor. They drift together and apart.',
+    lines: (v) => [['Move right  54 × garland + 20 × sin(18 × n + ', v, ' × garland)'], ['Move down  25 × n']],
+    fact: (v) => (v % 360 === 0 ? 'No shift, so all the garlands dance together.' : v === 180 ? 'Half a wave apart: when one goes left, the next goes right.' : 'Each garland starts its wave ' + v + '° after the one beside it.'),
+    ask: 'Try 0, then 180. Why does 360 look just like 0?',
+    make: (v, t) => { const o = []; for (let n = 0; n < 16; n++) for (let k = 0; k < 10; k++) o.push({ x: 54 * (k - 4.5) + 20 * Math.sin((18 * n + v * k) * RAD - t * 0.8), y: 25 * (n - 7.5), a: (n % 2 ? 30 : -30) * RAD, e: n % 4 === 3 && k % 5 === 3 ? '💛' : ['💮', '🧄', '🍁', '🌿', '🌼'][k % 5] }); return o; } },
 ];
 
 const $ = (id) => document.getElementById(id);
