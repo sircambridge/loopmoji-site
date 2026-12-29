@@ -1,9 +1,9 @@
-- name: Windows
-  key: windows_url
-  text: Windows 10 and 11. Unzip the folder, then open Loopmoji. The first time, Windows may say it doesn’t know the app. Press “More info”, then “Run anyway”.
-- name: Android
-  key: android_url
-  text: Phones and tablets. Open the downloaded file. The first time, Android asks you to allow installs from your browser.
 - name: iPhone and iPad
   key: ios_url
   text: Install Apple’s free TestFlight app first, then open this link again and press “Accept”. This is a test version, so new ones arrive often.
+- name: Android
+  key: android_url
+  text: Phones and tablets. Open the downloaded file. The first time, Android asks you to allow installs from your browser.
+- name: Windows
+  key: windows_url
+  text: Windows 10 and 11. Unzip the folder, then open Loopmoji. The first time, Windows may say it doesn’t know the app. Press “More info”, then “Run anyway”.

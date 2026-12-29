@@ -94,6 +94,7 @@
     g.translate(p.x, p.y); g.rotate(turn * RAD);
     g.font = size(at.ring) + 'px "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif';
     g.fillStyle = '#000';
+    g.textAlign = 'center'; g.textBaseline = 'middle';
     g.fillText(LIST[at.ring - 1], 0, 0);
   }
   show();

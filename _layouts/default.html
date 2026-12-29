@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#17171C">
+<meta name="theme-color" content="{% if page.sea %}#BFE6FF{% else %}#17171C{% endif %}">
 {% seo %}
 <link rel="icon" type="image/png" href="{{ '/images/icon.png' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/images/icon.png' | relative_url }}">
@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="{{ '/css/site.css' | relative_url }}">
 {% if site.analytics_id and site.analytics_id != "" %}<script src="{{ '/js/analytics.js' | relative_url }}" data-id="{{ site.analytics_id }}"></script>
 {% endif %}</head>
-<body>
+<body{% if page.sea %} class="home"{% endif %}>
 <header class="wrap top"><a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a><a class="nav" href="{{ '/#loop' | relative_url }}">The idea</a><a class="btn" href="{{ '/#try' | relative_url }}">Try it</a></header>
 <main>
 {{ content }}
