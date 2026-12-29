@@ -10,7 +10,7 @@ analytics_id: "G-KD72FE3QL1"
 # Downloads. Leave one empty and the site shows "Coming soon" for it.
 windows_url: "https://github.com/sircambridge/loopmoji-site/releases/latest/download/Loopmoji-Windows.zip"
 android_url: "https://github.com/sircambridge/loopmoji-site/releases/latest/download/Loopmoji.apk"
-ios_url: ""
+ios_url: "https://testflight.apple.com/join/wt6MMAx5"
 
 plugins:
   - jekyll-seo-tag

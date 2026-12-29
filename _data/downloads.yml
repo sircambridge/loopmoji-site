@@ -6,4 +6,4 @@
   text: Phones and tablets. Open the downloaded file. The first time, Android asks you to allow installs from your browser.
 - name: iPhone and iPad
   key: ios_url
-  text: Being tested now.
+  text: Install Apple’s free TestFlight app first, then open this link again and press “Accept”. This is a test version, so new ones arrive often.
