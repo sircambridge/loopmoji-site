@@ -1,8 +1,8 @@
 title: Loopmoji
 description: Change one number and the whole emoji pattern changes. Loopmoji teaches kids to think in loops, numbers and formulas.
 lang: en_US
-url: "https://sircambridge.github.io"
-baseurl: "/loopmoji-site"
+url: "https://loopmoji.com"
+baseurl: ""
 
 # Google Analytics, shared with the full app. Empty turns it off.
 analytics_id: "G-KD72FE3QL1"

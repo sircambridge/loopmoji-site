@@ -1,6 +1,7 @@
 # Loopmoji site
 
-The marketing site for the Loopmoji emoji pattern maker. Built by GitHub Pages with Jekyll.
+The marketing site for the Loopmoji emoji pattern maker. Built by GitHub Pages with Jekyll, at
+https://loopmoji.com. The domain is at GoDaddy; `CNAME` tells GitHub Pages about it.
 
 - `index.html`: the home page. `js/patterns.js` is the demo: the pattern you can drag, and every
   other drawing on the page. It is plain JavaScript, with no Flutter.
@@ -12,14 +13,13 @@ The marketing site for the Loopmoji emoji pattern maker. Built by GitHub Pages w
 
     bundle exec jekyll serve
 
-Then open http://127.0.0.1:4000/loopmoji-site/
+Then open http://127.0.0.1:4000/
 
 ## Update the full app
 
 In the app's folder, from PowerShell (Git Bash changes the base path):
 
-    flutter build web --release --base-href /loopmoji-site/app/
+    flutter build web --release --base-href /app/
 
 Copy `build/web` over `app/`, leaving out `canvaskit` (the app gets it from Google's servers) and
-`flutter.js.map`. If the site moves to its own domain, change `baseurl` in `_config.yml` and
-build with the matching `--base-href`.
+`flutter.js.map`.
