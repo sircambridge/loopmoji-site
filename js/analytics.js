@@ -1,4 +1,4 @@
-// Counts visits and presses of the download buttons. Nothing for ads: this is made for kids.
+// Counts visits and presses of the download buttons. Nothing for ads.
 // The full app at /app/ has an id of its own, see startWebAnalytics in its main.dart.
 (function () {
   var id = document.currentScript.dataset.id;

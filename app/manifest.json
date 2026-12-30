@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#FFE04D",
     "theme_color": "#FFE04D",
-    "description": "A pattern-making game for kids that teaches math and coding loops.",
+    "description": "A pattern-making game that teaches math and coding loops.",
     "orientation": "any",
     "prefer_related_applications": false,
     "icons": [

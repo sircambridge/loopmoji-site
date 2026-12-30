@@ -6,7 +6,7 @@ title: Change one number, change the whole pattern
 <div class="sea">
 <section class="wrap hero">
 <h1><span>Change one number.</span> <span id="moves">Every fish moves.</span></h1>
-<p>Loopmoji turns loops and formulas into moving emoji patterns that kids can play with. Drag the <span id="what">fish</span> and see what one number can do.</p>
+<p>Loopmoji turns loops and formulas into moving emoji patterns you can play with. Drag the <span id="what">fish</span> and see what one number can do.</p>
 <p class="get-line" id="get-it">Get it free for</p>
 <div class="gets" role="group" aria-labelledby="get-it">
 {% for d in site.data.downloads %}{% assign link = site[d.key] %}{% if link and link != "" %}<a class="btn" data-event="download_{{ d.key | remove: '_url' }}" href="{{ link }}">{{ d.name }}</a>
@@ -70,7 +70,7 @@ title: Change one number, change the whole pattern
 <section class="wrap band split" id="explain">
 <div class="stack">
 <h2>Stuck? Ask what’s going on</h2>
-<p>Every formula has an “Explain what’s going on” button. It works through the child’s own formula, one emoji at a time, and rings that emoji in the picture.</p>
+<p>Every formula has an “Explain what’s going on” button. It works through your own formula, one emoji at a time, and rings that emoji in the picture.</p>
 <p>Here twist is 40. Tap a number and watch the answer grow:</p>
 <div class="follow" id="follow" role="group" aria-label="Follow emoji number n"><b>n</b>{% for i in (1..5) %}<button type="button" aria-pressed="{% if i == 3 %}true{% else %}false{% endif %}">{{ i }}</button>{% endfor %}</div>
 <p class="answer" id="answer" aria-live="polite">40 × 3 = 120, so emoji 3 turns 120° clockwise.</p>
@@ -89,7 +89,7 @@ title: Change one number, change the whole pattern
 </section>
 
 <section class="wrap band">
-<h2>What kids pick up while they play</h2>
+<h2>What you pick up while you play</h2>
 <div class="grid">
 <div class="card"><h3>Loops</h3><p>One instruction, done again for every emoji. No copying and pasting.</p><code>n = 1, 2, 3 … 40</code></div>
 <div class="card"><h3>Numbers with names</h3><p>Call a number “twist” and use it everywhere. Change it once and the whole picture follows.</p><code>twist = 25</code></div>
