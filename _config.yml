@@ -12,6 +12,9 @@ windows_url: "https://github.com/sircambridge/loopmoji-site/releases/latest/down
 android_url: "https://github.com/sircambridge/loopmoji-site/releases/latest/download/Loopmoji.apk"
 ios_url: "https://testflight.apple.com/join/wt6MMAx5"
 
+# Support. The apps open /support/, so changing the invite here changes it there too.
+discord_url: "https://discord.gg/JWSAA4E96v"
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap

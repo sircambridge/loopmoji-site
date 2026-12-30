@@ -13,7 +13,7 @@ title: Change one number, change the whole pattern
 {% else %}<span class="btn off">{{ d.name }}: coming soon</span>
 {% endif %}{% endfor %}<a class="btn line" data-event="open_full_app" href="{{ '/app/' | relative_url }}">Open in your browser</a>
 </div>
-<p class="small">No ads. <a href="#download">How to install it</a></p>
+<p class="small">No ads. <a href="#download">How to install it</a> or <a href="{{ '/support/' | relative_url }}">get help</a></p>
 </section>
 <div class="stage" id="try"><canvas id="hero" role="img"></canvas><p class="drag" id="drag" aria-hidden="true">Drag me <span>↔</span></p></div>
 </div>
@@ -104,6 +104,7 @@ title: Change one number, change the whole pattern
 <div class="card get"><h3>In your browser</h3><p>The full app, filling the whole screen, with every lesson and puzzle. Nothing to install. It’s about a 4 MB download.</p><a class="btn" data-event="open_full_app" href="{{ '/app/' | relative_url }}">Open the full app</a></div>
 {% for d in site.data.downloads %}{% assign link = site[d.key] %}<div class="card get"><h3>{{ d.name }}</h3><p>{{ d.text }}</p>{% if link and link != "" %}<a class="btn" data-event="download_{{ d.key | remove: '_url' }}" href="{{ link }}" aria-label="Download for {{ d.name }}">Download</a>{% else %}<span class="btn off">Coming soon</span>{% endif %}</div>
 {% endfor %}</div>
+<p class="stuck">Stuck, or found a problem? <a data-event="open_discord" href="{{ site.discord_url }}">Ask on our Discord</a></p>
 </section>
 <script src="{{ '/js/patterns.js' | relative_url }}"></script>
 <script src="{{ '/js/why.js' | relative_url }}"></script>

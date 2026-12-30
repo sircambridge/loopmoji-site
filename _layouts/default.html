@@ -14,10 +14,10 @@
 {% if site.analytics_id and site.analytics_id != "" %}<script src="{{ '/js/analytics.js' | relative_url }}" data-id="{{ site.analytics_id }}"></script>
 {% endif %}</head>
 <body{% if page.sea %} class="home"{% endif %}>
-<header class="wrap top"><a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a><a class="nav" href="{{ '/#loop' | relative_url }}">The idea</a><a class="btn" href="{{ '/#try' | relative_url }}">Try it</a></header>
+<header class="wrap top"><a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a><a class="nav" href="{{ '/#loop' | relative_url }}">The idea</a><a class="nav help" href="{{ '/support/' | relative_url }}">Support</a><a class="btn" href="{{ '/#try' | relative_url }}">Try it</a></header>
 <main>
 {{ content }}
 </main>
-<footer class="wrap foot"><span>{{ site.title }}</span><a href="{{ '/privacy/' | relative_url }}">Privacy</a></footer>
+<footer class="wrap foot"><span>{{ site.title }}</span><a href="{{ '/support/' | relative_url }}">Support</a><a href="{{ '/privacy/' | relative_url }}">Privacy</a></footer>
 </body>
 </html>

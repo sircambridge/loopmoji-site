@@ -17,10 +17,12 @@ p { margin: 0; }
 .btn.off { background: none; border: 2px solid var(--line); color: var(--text); cursor: default; }
 .band { padding-top: 80px; padding-bottom: 80px; }
 .band h2 { margin-bottom: 28px; }
+.stuck { margin-top: 28px; }
 .top { min-height: 76px; display: flex; align-items: center; gap: 24px; }
 .top .btn { padding: 0 20px; }
 .brand { font: 800 20px var(--display); flex-grow: 1; text-decoration: none; }
 .nav { padding: 12px 0; white-space: nowrap; }
+@media (max-width: 480px) { .top { gap: 16px; } .nav.help { display: none; } }
 .hero { padding-top: 32px; padding-bottom: 8px; }
 .hero h1 { max-width: none; }
 .hero h1 span { display: block; text-wrap: balance; }
